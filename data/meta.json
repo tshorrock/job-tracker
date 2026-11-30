@@ -1,32 +1,32 @@
 {
-  "updated": "2026-11-29T10:23:22.663344+00:00",
-  "new_count": 0,
-  "total_count": 21,
+  "updated": "2026-11-30T11:35:10.466620+00:00",
+  "new_count": 1,
+  "total_count": 22,
   "model": "claude-sonnet-5",
   "sources": {
     "Apify LinkedIn": {
+      "fetched": 2,
+      "new": 2
+    },
+    "LinkedIn alerts": {
       "fetched": 1,
       "new": 0
     },
-    "LinkedIn alerts": {
-      "fetched": 6,
-      "new": 0
-    },
     "LinkedIn guest": {
-      "fetched": 350,
-      "new": 44
+      "fetched": 226,
+      "new": 37
     },
     "Careers pages": {
-      "fetched": 25,
+      "fetched": 24,
       "new": 1
     },
     "Adzuna": {
-      "fetched": 111,
+      "fetched": 76,
       "new": 2
     },
     "JSearch": {
-      "fetched": 0,
-      "new": 0
+      "fetched": 17,
+      "new": 4
     },
     "RemoteOK": {
       "fetched": 100,
@@ -42,11 +42,11 @@
     }
   },
   "prefilter_dropped": {
-    "hybrid": 4,
+    "hybrid": 3,
     "us_only": 0,
     "blocked_company": 0,
     "already_applied": 0,
-    "us_payroll": 13
+    "us_payroll": 20
   },
-  "email": "skipped: no new jobs"
+  "email": "sent"
 }
