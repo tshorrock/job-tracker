@@ -1,16 +1,190 @@
 [
   {
-    "title": "Chief Marketing Officer",
-    "company": "DestinationNova",
-    "url": "https://www.linkedin.com/jobs/view/4497187890/",
-    "source": "LinkedIn+",
+    "title": "Creative Director",
+    "company": "EVERSANA INTOUCH",
+    "url": "https://www.linkedin.com/jobs/view/4497542042/",
+    "source": "LinkedIn",
     "score": 2,
     "score_method": "claude-sonnet-5",
-    "score_reason": "Unpaid equity-only CMO role at an early-stage startup with no product focus on creative \u2014 not worth his time.",
+    "score_reason": "Creative Director title fits his background, but a bare listing with a Chicago location and no remote language is a weak signal for a fully remote Canadian hire.",
+    "facts": {
+      "lane": "CORE",
+      "seniority": "SENIOR_LEADER",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "US",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 6,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No job description available to confirm scope or seniority",
+        "Chicago location with no remote mention suggests possible onsite/hybrid",
+        "No pay or hire path info to assess feasibility for a non-US-authorized candidate"
+      ]
+    },
+    "where": "Chicago, IL listed, remote not stated",
+    "salary": ""
+  },
+  {
+    "title": "Vice-pr\u00e9sident/Vice-pr\u00e9sidente, Marque",
+    "company": "Canadian Cancer Society",
+    "url": "https://www.linkedin.com/jobs/view/4498555634/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Senior VP Brand role with real creative scope, but it's hybrid, Canadian-payroll, and paid in CAD well below his USD target.",
+    "facts": {
+      "lane": "CORE",
+      "seniority": "EXECUTIVE",
+      "remote": "HYBRID",
+      "geo": "CANADA_OK",
+      "hire_path": "CANADA_POSSIBLE",
+      "employer_base": "CANADA",
+      "pay_currency": "CAD",
+      "timezone": "AMERICAS_HOURS",
+      "fit": 6,
+      "comp_min_usd": 120000,
+      "comp_max_usd": 131000,
+      "red_flags": [
+        "Hybrid not fully remote",
+        "CAD pay below his $150K USD target",
+        "Scope leans heavily nonprofit marketing/fundraising, not pure creative leadership"
+      ]
+    },
+    "where": "Hybrid in Toronto, Vancouver, Calgary, Montreal, other Canadian cities",
+    "salary": "165,000\u2013180,000 CAD"
+  },
+  {
+    "title": "Experience Lead, GCS Creative Services",
+    "company": "AstraZeneca",
+    "url": "https://www.linkedin.com/jobs/view/4497552013/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a pharma account/ops management role, not a creative director position, despite the 'Creative Services' title.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "MID",
+      "remote": "HYBRID",
+      "geo": "CANADA_OK",
+      "hire_path": "CANADA_POSSIBLE",
+      "employer_base": "OTHER",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Hybrid 3 days/week in office, not remote",
+        "Role is account management/MLR compliance ops, not creative direction",
+        "Requires pharma/regulated-industry experience he doesn't have"
+      ]
+    },
+    "where": "Mississauga, Ontario, hybrid 3 days/week",
+    "salary": ""
+  },
+  {
+    "title": "Agency Director",
+    "company": "Nine Point Agency",
+    "url": "https://www.linkedin.com/jobs/view/4497337337/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Title-only posting for a vague 'Agency Director' role with no indication of creative scope or remote policy.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No job description available to confirm creative leadership scope",
+        "Title suggests operations/account management, not creative direction",
+        "Canadian employer likely means CAD pay, a step down for Travis"
+      ]
+    },
+    "where": "Vancouver, BC, Canada",
+    "salary": ""
+  },
+  {
+    "title": "Creative Director",
+    "company": "SoTalent",
+    "url": "https://www.linkedin.com/jobs/view/4495713597/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Title fits his CD background but zero details to judge remote, pay, or scope.",
+    "facts": {
+      "lane": "CORE",
+      "seniority": "SENIOR_LEADER",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 5,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No job description available",
+        "Location listed only as United States, remote status unclear",
+        "No pay or hire path information"
+      ]
+    },
+    "where": "United States (no remote info)",
+    "salary": ""
+  },
+  {
+    "title": "Head of Marketing",
+    "company": "FOUND",
+    "url": "https://www.linkedin.com/jobs/view/4497548268/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Head of Marketing is a general marketing leadership role, not a creative leadership fit, and almost nothing is stated about it.",
     "facts": {
       "lane": "NOT_A_FIT",
       "seniority": "EXECUTIVE",
-      "remote": "FULLY_REMOTE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No job description available to assess scope",
+        "Marketing (not creative) focus likely misaligned with his background",
+        "Location suggests onsite/LA-based, not confirmed remote"
+      ]
+    },
+    "where": "Los Angeles Metropolitan Area",
+    "salary": ""
+  },
+  {
+    "title": "Chief Marketing Officer",
+    "company": "Phifer & Company",
+    "url": "https://www.linkedin.com/jobs/view/4498540724/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Global FMCG CMO role requiring 18 years of consumer-brand marketing management experience, not creative leadership, and likely onsite in NYC.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
       "geo": "NOT_STATED",
       "hire_path": "UNCLEAR",
       "employer_base": "US",
@@ -20,1274 +194,490 @@
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "No salary offered at all, equity-only speculative arrangement",
-        "Role is general marketing/biz-dev, not creative leadership",
-        "Vague, early-stage company with unclear viability"
+        "Requires 18 years FMCG marketing management, not creative/CD background",
+        "No remote or location flexibility mentioned, likely onsite NYC",
+        "Scope is corporate marketing/brand management, not creative direction"
       ]
     },
-    "where": "Remote, listed as New York, United States",
-    "salary": "No salary; equity-only/ownership-based arrangement"
+    "where": "New York, NY (no remote mentioned)",
+    "salary": ""
   },
   {
-    "title": "Creative Director",
-    "company": "Sidekick",
-    "url": "https://www.linkedin.com/jobs/view/4498232789/",
+    "title": "Chief Marketing Officer",
+    "company": "TourAxis",
+    "url": "https://www.linkedin.com/jobs/view/4498535060/",
     "source": "LinkedIn",
     "score": 2,
     "score_method": "claude-sonnet-5",
-    "score_reason": "A hybrid, UX/UI-heavy DTC brand CD role in Toronto that clashes with his remote-only, non-UX focus.",
+    "score_reason": "This is a growth-marketing CMO role built around CAC, LTV and performance metrics, not a creative-direction job.",
     "facts": {
       "lane": "CORE",
-      "seniority": "SENIOR_LEADER",
-      "remote": "HYBRID",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
+      "seniority": "EXECUTIVE",
+      "remote": "REMOTE_SOME_TRAVEL",
+      "geo": "CANADA_OK",
+      "hire_path": "CANADA_POSSIBLE",
+      "employer_base": "OTHER",
       "pay_currency": "NOT_STATED",
       "timezone": "AMERICAS_HOURS",
       "fit": 3,
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "Requires 2 days/week in Toronto office, not remote",
-        "Heavy UX/UI product-page design work he's explicitly not interested in",
-        "No stated compensation figure, just 'top of market' claim"
+        "Requires a proven track record scaling revenue via paid acquisition/CAC, not Travis's background",
+        "No compensation stated",
+        "Likely hired via a non-US entity (UK or Canada), which is a pay/structure step down for him"
       ]
     },
-    "where": "Hybrid, Toronto, 2 days in-office",
-    "salary": "Top of the market for this role"
-  },
-  {
-    "title": "Brand Director \u2013 7 Days To Die",
-    "company": "Behaviour Interactive",
-    "url": "https://www.linkedin.com/jobs/view/4434654363/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Brand Director role at a Canadian game studio fits his seniority but location/remote status is unknown and likely tied to Montreal.",
-    "facts": {
-      "lane": "CORE",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 6,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No description available, can't confirm remote status",
-        "Likely onsite/hybrid in Montreal given employer base",
-        "Gaming brand focus rather than core ad/creative leadership"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
+    "where": "London, or East Coast US/Canada",
     "salary": ""
   },
   {
-    "title": "directeur, Exploitation des Services de cr\u00e9ation",
-    "company": "The Home Depot Canada",
-    "url": "https://www.linkedin.com/jobs/view/4497335706/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Title suggests a creative-ops management role at a retailer, not a hands-on creative leadership position, and almost nothing about remote, pay, or hiring path is stated.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 4,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Role framed as operations, not creative direction",
-        "No remote or geo info given",
-        "Retail/Home Depot context, not agency or brand creative leadership"
-      ]
-    },
-    "where": "Toronto, Ontario, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Manager, Brand & Communications",
-    "company": "Clark Builders",
-    "url": "https://www.linkedin.com/jobs/view/4427791284/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "A B2B construction-company marketing/proposals manager role, not creative leadership, and not remote.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not advertising creative leadership \u2014 focused on proposal development and marketing operations",
-        "No remote mention, Edmonton-based role",
-        "Mid-level manager title, not CD/ECD scope, likely well below his target comp"
-      ]
-    },
-    "where": "Edmonton, Alberta, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Lead, m\u00e9dias sociaux & cr\u00e9ation de contenu",
-    "company": "Monument",
-    "url": "https://www.linkedin.com/jobs/view/4497302077/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Social media/content lead role in Quebec reads mid-level and French-market focused, far below his CD scope.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "MID",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 3,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Title suggests social media/content management, not creative direction",
-        "No remote, pay, or scope details available",
-        "Likely requires French-language market focus mismatched to his experience"
-      ]
-    },
-    "where": "Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Marketing Manager",
-    "company": "RW&CO",
-    "url": "https://www.linkedin.com/jobs/view/4498272497/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "A retail marketing manager title in Montreal, not a creative leadership role for a senior CD.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Marketing Manager not Creative Director",
-        "Onsite Montreal location likely",
-        "No remote or pay info stated"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Directrice g\u00e9n\u00e9rale ou directeur g\u00e9n\u00e9ral du Service des communications",
-    "company": "Universit\u00e9 de Sherbrooke",
-    "url": "https://www.linkedin.com/jobs/view/4495743432/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a French-language, onsite university institutional communications/PR director role, not advertising creative leadership.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "CANADA_POSSIBLE",
-      "employer_base": "CANADA",
-      "pay_currency": "CAD",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 108000,
-      "comp_max_usd": 131000,
-      "red_flags": [
-        "Requires fluent French and institutional/government comms experience, not ad agency creative background",
-        "Fully onsite in Sherbrooke, Quebec \u2014 no remote option",
-        "Pay in CAD below his USD target, role is corporate comms not creative direction"
-      ]
-    },
-    "where": "Sherbrooke, Quebec, onsite campus role",
-    "salary": "147 983 $ \u00e0 179 873 $ CAD annuel"
-  },
-  {
-    "title": "Vice President Marketing",
-    "company": "Pet Valu",
-    "url": "https://www.linkedin.com/jobs/view/4498231768/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Title-only VP Marketing posting for a Canadian retailer, with no detail confirming a creative-leadership scope or remote option.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 3,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No job description available to assess creative scope",
-        "Location suggests onsite Canadian HQ role, not remote",
-        "VP Marketing is broader general marketing, not a creative director fit"
-      ]
-    },
-    "where": "Markham, Ontario, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Directeur principal, Acquisition et Marketing",
-    "company": "National Bank of Canada",
-    "url": "https://www.linkedin.com/jobs/view/4495721485/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a performance-marketing/acquisition director role at a bank, not a creative leadership position, and it's onsite in Montreal.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Role is marketing/acquisition strategy, not creative direction",
-        "Onsite in Montreal, no remote mention",
-        "No pay disclosed",
-        "Requires bilingual French/English, likely residency in Quebec"
-      ]
-    },
-    "where": "Montreal, Quebec office",
-    "salary": ""
-  },
-  {
-    "title": "Senior Director of Acquisition and Marketing",
-    "company": "National Bank of Canada",
-    "url": "https://www.linkedin.com/jobs/view/4495706943/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a pan-Canadian performance-marketing and acquisition strategy role, not a creative leadership job, and it's onsite in Montreal with a French-language requirement.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Role is marketing/performance strategy, not creative direction",
-        "Appears onsite in Montreal with bilingual French/English requirement",
-        "No remote option or pay stated, Canadian bank employer likely CAD payroll"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Director, Digital Marketing & Web Experience",
-    "company": "Varicent",
-    "url": "https://www.linkedin.com/jobs/view/4471983941/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Digital marketing/web experience director role, not a creative leadership position matching his background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Title suggests marketing/web ops not creative direction",
-        "Toronto on-site location likely, not remote",
-        "No description to confirm scope or pay"
-      ]
-    },
-    "where": "Toronto, Ontario, Canada",
-    "salary": ""
-  },
-  {
-    "title": "VP, Group Creative Director- Copy (Pharma Ad Agency Experience Required)",
-    "company": "Ladders",
-    "url": "https://www.linkedin.com/jobs/view/4495481528/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Pharma ad agency copy CD role is a specialty mismatch and from a source he's dismissed repeatedly.",
-    "facts": {
-      "lane": "CORE",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 3,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Requires pharma ad agency experience he doesn't have",
-        "Copywriting-specific leadership track, not his background",
-        "Posted via Ladders, a source he's consistently passed on"
-      ]
-    },
-    "where": "United States",
-    "salary": ""
-  },
-  {
-    "title": "Gestionnaire, Marketing",
-    "company": "RCL - Reitmans Canada Ltd/Lt\u00e9e",
-    "url": "https://www.linkedin.com/jobs/view/4498266360/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Mid-level retail marketing manager role in Montreal, not creative leadership and far below his seniority/pay target.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "HYBRID",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 3,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Hybrid in-office role, not remote",
-        "Marketing manager scope, not creative direction",
-        "No pay stated, likely well under $150K USD"
-      ]
-    },
-    "where": "Montreal, Quebec, hybrid",
-    "salary": ""
-  },
-  {
-    "title": "Brand Director",
-    "company": "Affordable Luxury Group",
-    "url": "https://www.linkedin.com/jobs/view/4497193203/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Title-only posting for a brand role in NYC with no details to confirm remote fit, pay, or creative scope.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 5,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No job description available to assess scope or seniority",
-        "Location listed as New York with no remote mention",
-        "Pay and hire path completely unstated"
-      ]
-    },
-    "where": "New York, NY (remote status unclear)",
-    "salary": ""
-  },
-  {
-    "title": "Director, Brand and Go to Market",
-    "company": "Simply Business",
-    "url": "https://www.linkedin.com/jobs/view/4471217008/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Title suggests brand/marketing strategy leadership, not creative direction, with almost no details to confirm fit.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 4,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No description available to confirm actual scope",
-        "Location listed as Boston with no remote mention",
-        "Title leans marketing/GTM rather than creative leadership"
-      ]
-    },
-    "where": "Boston, MA (no remote info)",
-    "salary": ""
-  },
-  {
-    "title": "Director of Brand Marketing and Communications",
-    "company": "ZOE",
-    "url": "https://www.linkedin.com/jobs/view/4495718515/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Brand marketing/comms director title with no description or remote info, too thin to evaluate properly.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 4,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No job description available",
-        "Location listed as Washington, DC with no remote mention",
-        "Title suggests marketing/comms rather than creative leadership"
-      ]
-    },
-    "where": "Washington, DC",
-    "salary": ""
-  },
-  {
-    "title": "Director, Marketing",
-    "company": "Morales Beverage Group (MBG)",
-    "url": "https://www.linkedin.com/jobs/view/4498141881/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "A generic 'Director, Marketing' title in Houston with no description gives no evidence of creative leadership scope or remote option.",
-    "facts": {
-      "lane": "ADJACENT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 3,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No job description to assess actual responsibilities",
-        "Likely onsite in Houston, no remote mention",
-        "Title suggests marketing management, not creative direction"
-      ]
-    },
-    "where": "Houston, TX (remote status unstated)",
-    "salary": ""
-  },
-  {
-    "title": "Senior Brand Designer, Systems & AI",
-    "company": "Paddle",
-    "url": "https://www.linkedin.com/jobs/view/4495740418/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a hands-on individual-contributor design/systems-builder role reporting to a VP, not a creative leadership position for a 30-year CD.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "HYBRID",
-      "geo": "CANADA_OK",
-      "hire_path": "CANADA_POSSIBLE",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Individual contributor design role, not CD/ECD leadership",
-        "Explicitly 'not a day-to-day creative production position' but also not strategic leadership \u2014 a hybrid designer/engineer hybrid job",
-        "No remote or pay details confirmed, tied to Toronto hub"
-      ]
-    },
-    "where": "Toronto hub, flexible within hub location",
-    "salary": ""
-  },
-  {
-    "title": "Senior AI Motion Designer, Silvie",
-    "company": "Pontosense",
-    "url": "https://www.linkedin.com/jobs/view/4497126070/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a mid-level motion design IC role, not a creative leadership position Travis targets.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Title suggests individual contributor design role, not leadership",
-        "No description available to confirm scope or seniority",
-        "Location listed as Toronto with no remote confirmation"
-      ]
-    },
-    "where": "Toronto, Ontario, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Senior Director, Brand Studio",
-    "company": "Arizent",
-    "url": "https://www.linkedin.com/jobs/view/4498154194/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Senior brand studio leadership role could fit but posting gives almost no detail to judge remote or hire path.",
-    "facts": {
-      "lane": "CORE",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 6,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No description available to assess scope or remote policy",
-        "Location listed as NYC metro with no stated remote option",
-        "Unknown pay and employer hiring practices"
-      ]
-    },
-    "where": "New York City Metropolitan Area",
-    "salary": ""
-  },
-  {
-    "title": "Creative Director",
-    "company": "Talently",
-    "url": "https://www.linkedin.com/jobs/view/4498247215/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Title alone fits his background but no details to judge remote, pay, or scope.",
-    "facts": {
-      "lane": "CORE",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 5,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No job description available",
-        "Location listed as New York with no remote mention",
-        "No pay information provided"
-      ]
-    },
-    "where": "New York, United States",
-    "salary": ""
-  },
-  {
-    "title": "Head of AI Design",
-    "company": "Baker Tilly US",
-    "url": "https://www.linkedin.com/jobs/view/4479458875/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a UX/product design leadership role for AI tooling, not advertising creative direction\u2014exactly the kind of job Travis says he's not interested in.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "USD",
-      "timezone": "NOT_STATED",
-      "fit": 2,
-      "comp_min_usd": 200000,
-      "comp_max_usd": 260000,
-      "red_flags": [
-        "Core focus is HCI/product design, not brand or advertising creative",
-        "No remote confirmation despite a specific CA city listed",
-        "Requires deep UX research and design-systems background, not his specialty"
-      ]
-    },
-    "where": "Pasadena, CA; remote status unspecified",
-    "salary": "$200,000\u2013$260,000 national pay range; same in California"
-  },
-  {
-    "title": "Creative Director",
-    "company": "Teton Ridge",
-    "url": "https://www.linkedin.com/jobs/view/4497899468/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Solid CD scope across brand/campaigns but based in Fort Worth with no remote language, so likely onsite/hybrid.",
-    "facts": {
-      "lane": "CORE",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 6,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No remote policy stated despite listing a specific city",
-        "No pay disclosed",
-        "Entertainment/western lifestyle brand is a stretch from his auto/CPG ad background"
-      ]
-    },
-    "where": "Fort Worth, TX (no remote mention)",
-    "salary": ""
-  },
-  {
-    "title": "Creative Director, Sponsored Campaigns and Editorial Programs",
-    "company": "Windrose Agency Inc.",
-    "url": "https://www.linkedin.com/jobs/view/4498148494/",
-    "source": "LinkedIn",
-    "score": 2,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Creative Director title fits his background but almost nothing else is stated, including remote eligibility.",
-    "facts": {
-      "lane": "CORE",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 6,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "No description available to confirm scope or remote policy",
-        "Location listed as New York with no remote mention",
-        "No pay or hire path information"
-      ]
-    },
-    "where": "New York, NY (remote status unclear)",
-    "salary": ""
-  },
-  {
-    "title": "Director of Marketing",
-    "company": "NEXSOURCE POWER",
-    "url": "https://www.linkedin.com/jobs/view/4497308019/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is an onsite B2B/industrial marketing generalist role in Red Deer with no ad/creative leadership scope, a total mismatch for Travis.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Onsite in small-city Alberta, not remote",
-        "Generalist marketing/SEO/social role, not creative leadership",
-        "No pay stated and likely well below his $150K USD target"
-      ]
-    },
-    "where": "Red Deer, Alberta, on-site (gym facility mentioned)",
-    "salary": ""
-  },
-  {
-    "title": "Marketing Manager, Investor Marketing",
-    "company": "Skyline Group of Companies",
-    "url": "https://www.linkedin.com/jobs/view/4497331308/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a $80K CAD onsite investor-marketing manager role, nowhere near his senior creative leadership level or pay target.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "CAD",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Onsite in Guelph, not remote",
-        "Pay far below his $150K USD target, likely CAD",
-        "Marketing/investor acquisition role, not a creative director position"
-      ]
-    },
-    "where": "Onsite in Guelph, Ontario office",
-    "salary": "Starting at $80,000 annually plus bonus (CAD implied)"
-  },
-  {
-    "title": "Responsable Marketing de Marque Kiehl's | BML Role - Kiehl's",
-    "company": "L'Or\u00e9al",
-    "url": "https://www.linkedin.com/jobs/view/4497318495/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Brand marketing/product management role for a beauty brand, not a creative leadership position, and no remote mention.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not a creative director role \u2014 this is brand/product marketing management",
-        "No remote or compensation details given",
-        "Onsite in Montreal with no travel or remote flexibility mentioned"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Gestionnaire, Marketing",
-    "company": "RW&CO",
-    "url": "https://www.linkedin.com/jobs/view/4498279061/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a marketing manager role, not creative leadership, and a mismatch for his background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Title is Marketing Manager, not Creative Director",
-        "No description available to confirm scope",
-        "Likely onsite in Montreal, not remote"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "VP, UX Design",
-    "company": "Shutterfly",
-    "url": "https://www.linkedin.com/jobs/view/4495743908/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a UX/product design leadership role, which Travis explicitly doesn't want.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "UX/UI design focus, not creative/brand leadership",
-        "Location listed as Eden Prairie, MN with no remote mention",
-        "No description available to confirm scope"
-      ]
-    },
-    "where": "Eden Prairie, MN",
-    "salary": ""
-  },
-  {
-    "title": "Senior AI Product Builder",
-    "company": "G2",
-    "url": "https://www.linkedin.com/jobs/view/4473555197/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a hands-on product designer/engineer IC role, not creative leadership, and wrong for Travis entirely.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "UNCLEAR",
-      "geo": "US_ONLY",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Requires hands-on coding/implementation ability, not a creative direction role",
-        "Individual contributor, not a leadership position",
-        "No remote policy or compensation stated"
-      ]
-    },
-    "where": "United States",
-    "salary": ""
-  },
-  {
-    "title": "Motion Designer | Designer en animation et montage vid\u00e9o \u2013 Contrat",
-    "company": "MTY Food Group",
-    "url": "https://www.linkedin.com/jobs/view/4498251261/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a junior motion designer contract role, far below Travis's creative leadership level.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "JUNIOR",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "CONTRACT",
-      "employer_base": "CANADA",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Individual contributor design role, not leadership",
-        "Likely junior/mid-level pay for a motion designer",
-        "No remote or compensation details provided"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "VP of Member Experience",
-    "company": "YMCA of the USA",
-    "url": "https://www.linkedin.com/jobs/view/4495471789/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Member experience VP at a nonprofit gym/community org has nothing to do with Travis's advertising/creative leadership background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not a creative role at all",
-        "Nonprofit community org, not agency or brand creative",
-        "Likely onsite, small-town location"
-      ]
-    },
-    "where": "Granite, OK (unclear if remote)",
-    "salary": ""
-  },
-  {
-    "title": "Director, Customer Experience",
-    "company": "Pandora",
-    "url": "https://www.linkedin.com/jobs/view/4495446944/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "Customer experience operations role, not creative leadership, and tied to a physical location.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "UNCLEAR",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not a creative role",
-        "Onsite location implied",
-        "No remote mention"
-      ]
-    },
-    "where": "Glen Burnie, MD",
-    "salary": ""
-  },
-  {
-    "title": "Senior Director, Customer Experience and Strategic Execution",
-    "company": "Ladders",
-    "url": "https://www.linkedin.com/jobs/view/4495486343/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a customer experience/operations role, not a creative leadership position, and a mismatch for his background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "SENIOR_LEADER",
-      "remote": "UNCLEAR",
-      "geo": "US_ONLY",
-      "hire_path": "UNCLEAR",
-      "employer_base": "US",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not a creative role at all",
-        "No description available to confirm scope",
-        "From Ladders, a source he's repeatedly dismissed"
-      ]
-    },
-    "where": "United States",
-    "salary": ""
-  },
-  {
-    "title": "General Manager, Canada",
-    "company": "Storypark",
-    "url": "https://www.linkedin.com/jobs/view/4498152199/",
-    "source": "LinkedIn",
-    "score": 1,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a general manager/commercial business-building role for a childcare SaaS company, not a creative leadership position.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "UNCLEAR",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not a creative role at all - it's a GM/commercial leadership position",
-        "Requires sales, customer onboarding and P&L experience, not creative direction",
-        "No mention of remote work; appears to be based in Toronto"
-      ]
-    },
-    "where": "Greater Toronto Area, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Director of Marketing & Communications",
-    "company": "Persephone Theatre",
-    "url": "https://www.linkedin.com/jobs/view/4497329677/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "A $55-60K CAD onsite marketing/comms director role at a regional theatre is far below his pay, seniority, and creative scope.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "CAD",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 40000,
-      "comp_max_usd": 44000,
-      "red_flags": [
-        "Pay is roughly $40-44K USD, far under his $150K+ target",
-        "Onsite in Saskatoon, not remote",
-        "Role is marketing/comms/box-office management, not creative leadership"
-      ]
-    },
-    "where": "Saskatoon, Saskatchewan, onsite",
-    "salary": "$55,000-$60,000 CAD"
-  },
-  {
-    "title": "Audience Engagement and Multimedia Lead",
-    "company": "ASL19",
-    "url": "https://www.linkedin.com/jobs/view/4497328770/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a mid-level social-media/audience-engagement contractor role requiring native Persian fluency, nothing like Travis's senior ad-creative leadership background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "UNCLEAR",
-      "geo": "CANADA_OK",
-      "hire_path": "CONTRACT",
-      "employer_base": "CANADA",
-      "pay_currency": "CAD",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 55000,
-      "comp_max_usd": 59000,
-      "red_flags": [
-        "Requires native/near-native Persian fluency and deep Iranian audience expertise",
-        "Pay is far below his $150K+ USD target and in CAD, not USD",
-        "Role is audience engagement/community management, not creative direction"
-      ]
-    },
-    "where": "Greater Toronto Area, Canada; remote option possible",
-    "salary": "$75,000-$80,000 CAD (annual)"
-  },
-  {
-    "title": "Director, Marketing \u2013 Breast Cancer",
+    "title": "Director, Marketing \u2013 Lung Cancer",
     "company": "AstraZeneca",
-    "url": "https://www.linkedin.com/jobs/view/4497194967/",
+    "url": "https://www.linkedin.com/jobs/view/4497536668/",
     "source": "LinkedIn",
-    "score": 0,
+    "score": 2,
     "score_method": "claude-sonnet-5",
-    "score_reason": "This is pharma brand marketing management, not creative leadership \u2014 completely outside his background and skillset.",
+    "score_reason": "This is a pharma brand marketing director role, not creative leadership, and wrong field entirely.",
     "facts": {
       "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "HYBRID",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 0,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Pharmaceutical product marketing, not advertising/creative",
-        "Hybrid 3 days/week in office, not remote",
-        "No pay stated, likely Canadian payroll"
-      ]
-    },
-    "where": "Toronto/Mississauga, 3 days office",
-    "salary": ""
-  },
-  {
-    "title": "Programmeur\u00b7euse R&D (Rendering) - La Forge",
-    "company": "Ubisoft Montr\u00e9al",
-    "url": "https://www.linkedin.com/jobs/view/4495734761/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a rendering/graphics R&D software engineering role, completely unrelated to creative direction.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 0,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Not a creative leadership role at all - it's a C++/graphics programming position",
-        "No remote mention - appears onsite in Montreal",
-        "Requires deep technical skills (C++, HLSL, ML, ray tracing) Travis doesn't have"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Principal Technical Artist - Characters (Unreal)",
-    "company": "Ubisoft",
-    "url": "https://www.linkedin.com/jobs/view/4495739566/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a technical artist/rigging/pipeline engineering role in game dev, nothing to do with Travis's creative leadership background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 0,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Technical art/engineering role, not creative direction",
-        "Onsite in Montreal, no remote mentioned",
-        "Completely different skillset (rigging, pipelines, Unreal Engine)"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Artiste technique Principal\u00b7e - Personnages (Unreal)",
-    "company": "Ubisoft",
-    "url": "https://www.linkedin.com/jobs/view/4495739565/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a technical character artist role for video game production, completely unrelated to Travis's creative leadership background.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
-      "timezone": "NOT_STATED",
-      "fit": 0,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
-      "red_flags": [
-        "Technical art/engineering role, not creative direction",
-        "Requires deep Unreal Engine/rigging expertise he doesn't have",
-        "Onsite in Montreal with no remote mention"
-      ]
-    },
-    "where": "Montreal, Quebec, Canada",
-    "salary": ""
-  },
-  {
-    "title": "Designer",
-    "company": "StackAI",
-    "url": "https://www.linkedin.com/jobs/view/4498259338/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a product/UX/brand designer IC role, not creative leadership, and wrong discipline entirely for Travis.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
-      "geo": "NOT_STATED",
-      "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "CAD",
-      "timezone": "NOT_STATED",
-      "fit": 1,
-      "comp_min_usd": 91000,
-      "comp_max_usd": 109000,
-      "red_flags": [
-        "Product/UX design IC role, explicitly excluded per his preferences",
-        "Figma-based design systems work, not advertising creative leadership",
-        "Junior-mid level pay and scope far below his target"
-      ]
-    },
-    "where": "Vancouver, British Columbia, Canada",
-    "salary": "CA$125,000.00/yr - CA$150,000.00/yr"
-  },
-  {
-    "title": "D\u00e9veloppeur Power Platform",
-    "company": "Digitacore",
-    "url": "https://www.linkedin.com/jobs/view/4497321189/",
-    "source": "LinkedIn",
-    "score": 0,
-    "score_method": "claude-sonnet-5",
-    "score_reason": "This is a software developer role, not creative leadership, and entry-level besides.",
-    "facts": {
-      "lane": "NOT_A_FIT",
-      "seniority": "JUNIOR",
+      "seniority": "SENIOR_LEADER",
       "remote": "UNCLEAR",
       "geo": "NOT_STATED",
       "hire_path": "UNCLEAR",
       "employer_base": "UNCLEAR",
       "pay_currency": "NOT_STATED",
       "timezone": "NOT_STATED",
-      "fit": 0,
+      "fit": 2,
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "Not a creative role - Power Platform developer/engineer",
-        "Entry level seniority per LinkedIn",
-        "No pay or remote policy stated"
+        "Pharmaceutical marketing, not creative/advertising leadership",
+        "No remote or compensation info provided",
+        "Likely requires pharma industry domain expertise"
+      ]
+    },
+    "where": "Mississauga, Ontario, Canada",
+    "salary": ""
+  },
+  {
+    "title": "VP, Head of Podcast Go-To-Market",
+    "company": "Vox Media",
+    "url": "https://www.linkedin.com/jobs/view/4472651127/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a go-to-market/commercial podcast strategy role, not a creative leadership job.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "US",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No creative scope indicated, sounds like a business/marketing strategy role",
+        "No remote or geo info available, only snippet",
+        "NY-based with no remote mention suggests onsite/hybrid"
+      ]
+    },
+    "where": "New York, NY",
+    "salary": ""
+  },
+  {
+    "title": "Vice President of Marketing",
+    "company": "LifeStone Discipleship Ministries",
+    "url": "https://www.linkedin.com/jobs/view/4495486954/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "A VP Marketing role at a small religious ministry in Ohio is a poor match for a 30-year ad CD's creative leadership background.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Likely onsite given Ohio location with no remote mention",
+        "Marketing (not creative) leadership scope unclear",
+        "Small niche ministry org, unlikely to meet $150K+ comp target"
+      ]
+    },
+    "where": "Medina, OH",
+    "salary": ""
+  },
+  {
+    "title": "Corporate Vice President, Head of Field Digital Communications & Experience",
+    "company": "New York Life",
+    "url": "https://www.linkedin.com/jobs/view/4497359764/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a corporate digital communications/experience leadership role at an insurance company, not a creative direction job.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "US",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Title suggests corporate comms/field experience, not creative leadership",
+        "No remote or compensation info given",
+        "Likely onsite in NYC given no remote mention"
+      ]
+    },
+    "where": "New York, NY",
+    "salary": ""
+  },
+  {
+    "title": "Director, Customer Marketing",
+    "company": "Coveo",
+    "url": "https://www.linkedin.com/jobs/view/4496134083/",
+    "source": "LinkedIn",
+    "score": 2,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Customer marketing director role is a marketing/demand-gen function, not creative leadership.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No creative scope implied by title",
+        "Canadian employer likely means CAD pay",
+        "Almost no detail available to assess"
       ]
     },
     "where": "Canada",
     "salary": ""
   },
   {
-    "title": "Chief Experience Officer",
-    "company": "IJ & Jeann\u00e9 Wagner Jewish Community Center",
-    "url": "https://www.linkedin.com/jobs/view/4497329599/",
+    "title": "Managing Director of Canada",
+    "company": "Arnold Ash Group",
+    "url": "https://www.linkedin.com/jobs/view/4498524748/",
     "source": "LinkedIn",
-    "score": 0,
+    "score": 2,
     "score_method": "claude-sonnet-5",
-    "score_reason": "This is an onsite community-center membership/hospitality operations role with no creative or advertising scope whatsoever.",
+    "score_reason": "Managing Director role with no description is a general business leadership title, not a creative role.",
     "facts": {
       "lane": "NOT_A_FIT",
       "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 2,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "No job description available",
+        "Title suggests general management, not creative leadership",
+        "Unknown company and scope"
+      ]
+    },
+    "where": "Ontario, Canada",
+    "salary": ""
+  },
+  {
+    "title": "Design Director \u2013 7 Days to Die",
+    "company": "Behaviour Interactive",
+    "url": "https://www.linkedin.com/jobs/view/4395716952/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a game design/systems leadership role, not creative advertising/brand direction, and a complete mismatch for Travis's background.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
       "remote": "ONSITE",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Game design (systems, progression, balance) not creative direction",
+        "No remote mention - appears onsite in Montreal",
+        "Requires deep game design/live-ops expertise he doesn't have"
+      ]
+    },
+    "where": "Montreal, Quebec, Canada",
+    "salary": ""
+  },
+  {
+    "title": "Chief Growth Officer",
+    "company": "Brixey & Meyer",
+    "url": "https://www.linkedin.com/jobs/view/4497534512/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Chief Growth Officer is a business-development/sales executive role, not creative leadership, and shows as onsite in Ohio.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Title suggests sales/growth, not creative leadership",
+        "No description available to confirm scope",
+        "Likely onsite in Ohio"
+      ]
+    },
+    "where": "Kettering, OH",
+    "salary": ""
+  },
+  {
+    "title": "Director of Marketing - 12 Month Contract",
+    "company": "Ratehub.ca",
+    "url": "https://www.linkedin.com/jobs/view/4498293114/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a performance-marketing/growth-leadership role (lead gen, ROAS, CRM, affiliates) with no creative/brand-storytelling scope fitting Travis's CD background.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "CONTRACT",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Not a creative leadership role \u2014 it's a performance/growth marketing director job",
+        "12-month contract tied to Toronto office, remote status unclear",
+        "No pay stated and no AI creative or brand creative emphasis"
+      ]
+    },
+    "where": "Toronto, Ontario, Canada",
+    "salary": ""
+  },
+  {
+    "title": "Brand Director",
+    "company": "SBH Fashion",
+    "url": "https://www.linkedin.com/jobs/view/4473970747/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a commercial brand/licensing management role for housewares, not creative leadership, and a poor fit.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "MID",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "US",
+      "pay_currency": "USD",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 150000,
+      "comp_max_usd": 150000,
+      "red_flags": [
+        "Not a creative role\u2014focused on licensing, retail distribution and revenue targets",
+        "No mention of remote work, located in Brooklyn, NY",
+        "Requires consumer products/licensing experience Travis doesn't have"
+      ]
+    },
+    "where": "Brooklyn, NY",
+    "salary": "$150,000"
+  },
+  {
+    "title": "Director of Delivery",
+    "company": "Space Dinosaurs",
+    "url": "https://www.linkedin.com/jobs/view/4497348744/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a technical delivery/program management leadership role with zero creative scope, totally outside Travis's expertise.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "FULLY_REMOTE",
+      "geo": "NOT_STATED",
+      "hire_path": "OPEN_GLOBAL",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Not a creative role at all - it's software delivery/project management",
+        "No pay stated",
+        "Requires deep agile/software development leadership background he doesn't have"
+      ]
+    },
+    "where": "Canada listed; remote, work from anywhere",
+    "salary": ""
+  },
+  {
+    "title": "Director, Communications - Canadian Banking",
+    "company": "Scotiabank",
+    "url": "https://www.linkedin.com/jobs/view/4497348391/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is corporate/internal and external communications for a bank, not creative direction, and it's onsite in Toronto on CAD pay.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "ONSITE",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Not a creative leadership role - this is corporate communications/PR",
+        "Onsite in Toronto, not remote",
+        "Canadian employer, likely CAD pay, well below his target"
+      ]
+    },
+    "where": "Toronto, Ontario, Canada",
+    "salary": ""
+  },
+  {
+    "title": "Lead, Executive Communications and Speechwriting",
+    "company": "EEONLINE",
+    "url": "https://www.linkedin.com/jobs/view/4498284973/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "Executive communications/speechwriting role is outside Travis's creative leadership background entirely.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "MID",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Not a creative leadership role",
+        "No description available to confirm scope",
+        "Speechwriting is unrelated to his skill set"
+      ]
+    },
+    "where": "Ontario, Canada",
+    "salary": ""
+  },
+  {
+    "title": "Senior Manager Communications",
+    "company": "TD",
+    "url": "https://www.linkedin.com/jobs/view/4498257772/",
+    "source": "LinkedIn",
+    "score": 1,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is internal corporate communications/change management at a bank, not creative leadership, and pays in CAD with no remote mention.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "MID",
+      "remote": "ONSITE",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "CAD",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 85000,
+      "comp_max_usd": 120000,
+      "red_flags": [
+        "Not a creative role at all \u2014 internal comms/change management function",
+        "No remote or hybrid policy stated, location is Toronto office",
+        "CAD pay, well below his $150K+ USD target"
+      ]
+    },
+    "where": "Toronto, Ontario, Canada",
+    "salary": "$115,600 - $163,200 CAD"
+  },
+  {
+    "title": "Directeur ou directrice marketing",
+    "company": "My Little Big Web | Agence Web",
+    "url": "https://www.linkedin.com/jobs/view/4495706629/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a B2B demand-generation marketing director role for a sales-training franchise, not a creative leadership job, and it pays well under his target in CAD.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "REMOTE_SOME_TRAVEL",
+      "geo": "CANADA_OK",
+      "hire_path": "CANADA_POSSIBLE",
+      "employer_base": "CANADA",
+      "pay_currency": "CAD",
+      "timezone": "AMERICAS_HOURS",
+      "fit": 2,
+      "comp_min_usd": 91000,
+      "comp_max_usd": 102000,
+      "red_flags": [
+        "Not a creative/brand leadership role \u2014 B2B lead-gen and franchise marketing",
+        "Requires residency in Quebec or Ontario, which he doesn't have",
+        "Base pay in CAD far below his $150K+ USD target"
+      ]
+    },
+    "where": "Must reside in Quebec or Ontario, remote with occasional travel",
+    "salary": "125 000 $ \u00e0 140 000 $ CAD + bonus annuel de 10%"
+  },
+  {
+    "title": "Division Vice President, Scientific Publications & Guidelines",
+    "company": "American College of Cardiology",
+    "url": "https://www.linkedin.com/jobs/view/4455538666/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a medical publishing/scientific guidelines leadership role at a cardiology association, nothing to do with Travis's creative advertising background.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
       "geo": "NOT_STATED",
       "hire_path": "UNCLEAR",
       "employer_base": "US",
@@ -1297,51 +687,167 @@
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "Not a creative leadership role at all - it's membership/hospitality/fitness operations",
-        "Clearly onsite in Salt Lake City, not remote",
-        "No pay stated"
+        "Not a creative role at all",
+        "Likely requires medical/scientific publishing expertise",
+        "No remote or compensation info available"
       ]
     },
-    "where": "Salt Lake City, onsite at the JCC",
-    "salary": "Commensurate with similar positions"
+    "where": "Washington, DC",
+    "salary": ""
   },
   {
-    "title": "Associate Director of Service Operations & Retention",
-    "company": "Peninsula Canada",
-    "url": "https://www.linkedin.com/jobs/view/4498182093/",
+    "title": "Director of Content",
+    "company": "From Day One",
+    "url": "https://www.linkedin.com/jobs/view/4498555765/",
     "source": "LinkedIn",
     "score": 0,
     "score_method": "claude-sonnet-5",
-    "score_reason": "This is a call-center/customer service operations director role with zero creative scope, a total mismatch for Travis.",
+    "score_reason": "This is a journalism/conference-editorial leadership role, not creative/brand direction, so it's a poor match for Travis's agency CD background.",
     "facts": {
       "lane": "NOT_A_FIT",
       "seniority": "SENIOR_LEADER",
-      "remote": "ONSITE",
+      "remote": "REMOTE_SOME_TRAVEL",
       "geo": "NOT_STATED",
       "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
+      "employer_base": "US",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 1,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Requires journalism/media editorial background, not advertising creative",
+        "No pay stated",
+        "Role is about booking moderators and editorial calendars, not creative campaigns"
+      ]
+    },
+    "where": "Remote with regular travel to event cities",
+    "salary": ""
+  },
+  {
+    "title": "VP Office of the Customer",
+    "company": "LoanCare",
+    "url": "https://www.linkedin.com/jobs/view/4498564246/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "A VP customer experience role at a loan servicing company has nothing to do with creative leadership.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "UNCLEAR",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "US",
       "pay_currency": "NOT_STATED",
       "timezone": "NOT_STATED",
       "fit": 0,
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "Not a creative role at all \u2014 contact centre/retention ops",
-        "Onsite in Toronto, not remote",
-        "No pay stated"
+        "Not a creative role at all",
+        "Title suggests customer service/ops, not creative",
+        "Almost no detail available to assess further"
       ]
     },
-    "where": "Toronto, Ontario office, downtown near Union Station",
+    "where": "United States",
     "salary": ""
   },
   {
-    "title": "Senior Manager, Contact Center - Escalations (Executive Escalations and Customer Advocacy)",
-    "company": "Walmart Canada",
-    "url": "https://www.linkedin.com/jobs/view/4473039298/",
+    "title": "VP, Customer Success",
+    "company": "Property Vista",
+    "url": "https://www.linkedin.com/jobs/view/4497526445/",
     "source": "LinkedIn",
     "score": 0,
     "score_method": "claude-sonnet-5",
-    "score_reason": "This is a customer service/escalations management role with zero creative leadership component, a complete mismatch for Travis's background.",
+    "score_reason": "This is a VP Customer Success SaaS operations role with zero creative scope, a total mismatch for Travis's creative leadership background.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "EXECUTIVE",
+      "remote": "ONSITE",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "CAD",
+      "timezone": "NOT_STATED",
+      "fit": 0,
+      "comp_min_usd": 109000,
+      "comp_max_usd": 164000,
+      "red_flags": [
+        "Not a creative role at all - customer success/support operations",
+        "Likely onsite in Toronto, not remote",
+        "Pay in CAD well below his USD target"
+      ]
+    },
+    "where": "Toronto, Ontario, Canada",
+    "salary": "150,000 - 225,000 CAD per year (Toronto, ON)"
+  },
+  {
+    "title": "Directeur ou Directrice, exp\u00e9rience clients",
+    "company": "Humania Assurance Inc.",
+    "url": "https://www.linkedin.com/jobs/view/4496124154/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a customer service/call center operations director role in insurance, not a creative leadership position at all.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "HYBRID",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 0,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Not a creative role - customer experience/call center management",
+        "Hybrid not remote",
+        "No stated pay"
+      ]
+    },
+    "where": "St-Hyacinthe, Quebec, hybrid",
+    "salary": ""
+  },
+  {
+    "title": "Head of Training & Guest Services",
+    "company": "Pizzaiolo The Pizza Maker's Pizza",
+    "url": "https://www.linkedin.com/jobs/view/4497327000/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a restaurant franchise training/operations role with zero creative scope, not a fit for Travis's background.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "ONSITE",
+      "geo": "NOT_STATED",
+      "hire_path": "UNCLEAR",
+      "employer_base": "CANADA",
+      "pay_currency": "NOT_STATED",
+      "timezone": "NOT_STATED",
+      "fit": 0,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
+      "red_flags": [
+        "Not a creative role at all - training/ops/compliance for a pizza franchise",
+        "Onsite with field travel, not remote",
+        "No pay stated"
+      ]
+    },
+    "where": "Mississauga, Ontario; field travel required",
+    "salary": ""
+  },
+  {
+    "title": "Manager, Patient Experience & Engagement",
+    "company": "HealthOne Medical & Wellness",
+    "url": "https://www.linkedin.com/jobs/view/4496109910/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is an on-site patient experience operations manager role in healthcare retail, completely unrelated to creative leadership.",
     "facts": {
       "lane": "NOT_A_FIT",
       "seniority": "MID",
@@ -1355,51 +861,80 @@
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "Not a creative role at all - customer service/call center management",
-        "Onsite in Mississauga, not remote",
-        "Pay in CAD, well below his $150K USD target"
+        "Fully on-site, 5 days a week, not remote",
+        "Not a creative role at all - customer service/ops management",
+        "Pay far below his $150K+ USD target and in CAD"
       ]
     },
-    "where": "Mississauga, Ontario, Canada (onsite)",
-    "salary": "$109,400.00 - $150,480.00 CAD"
+    "where": "On-site, Toronto clinics, 5 days/week",
+    "salary": "$70,000\u2013$90,000 Annually (CAD)"
   },
   {
-    "title": "Directeur.trice service client (H/F/D) - Temps plein",
-    "company": "Fairmont Hotels & Resorts",
-    "url": "https://www.linkedin.com/jobs/view/4472144991/",
+    "title": "General Manager",
+    "company": "Perseus Group, Constellation Software",
+    "url": "https://www.linkedin.com/jobs/view/4496121472/",
     "source": "LinkedIn",
     "score": 0,
     "score_method": "claude-sonnet-5",
-    "score_reason": "This is a hotel guest-services director role at Ch\u00e2teau Frontenac, completely unrelated to creative leadership.",
+    "score_reason": "This is a GM/P&L operations role running sales, product, finance and HR for a B2B SaaS business, not a creative leadership job.",
     "facts": {
       "lane": "NOT_A_FIT",
-      "seniority": "MID",
-      "remote": "ONSITE",
+      "seniority": "EXECUTIVE",
+      "remote": "HYBRID",
       "geo": "NOT_STATED",
       "hire_path": "UNCLEAR",
-      "employer_base": "OTHER",
-      "pay_currency": "NOT_STATED",
+      "employer_base": "CANADA",
+      "pay_currency": "CAD",
       "timezone": "NOT_STATED",
       "fit": 0,
-      "comp_min_usd": 0,
-      "comp_max_usd": 0,
+      "comp_min_usd": 109000,
+      "comp_max_usd": 146000,
       "red_flags": [
-        "Not a creative role at all - hotel operations management",
-        "Onsite only, no remote possibility",
-        "Requires hospitality management background, not creative/advertising experience"
+        "Not a creative role at all - general management of software business operations",
+        "Hybrid in-office requirement plus 25-50% travel, not remote",
+        "CAD pay well below his $150K+ USD target"
       ]
     },
-    "where": "Qu\u00e9bec City hotel, onsite",
-    "salary": ""
+    "where": "GTA, Canada, hybrid 1-2 days/week",
+    "salary": "CA$150,000.00/yr - CA$200,000.00/yr"
   },
   {
-    "title": "Service Improvement Lead",
-    "company": "City of Edmonton",
-    "url": "https://www.linkedin.com/jobs/view/4495751126/",
+    "title": "Director, Workforce Insight Solutions & Product Strategy",
+    "company": "Equinix",
+    "url": "https://www.linkedin.com/jobs/view/4496134103/",
     "source": "LinkedIn",
     "score": 0,
     "score_method": "claude-sonnet-5",
-    "score_reason": "A municipal government operations/service-improvement role with no creative scope, nothing to do with Travis's background.",
+    "score_reason": "This is a people-analytics/HR data product leadership role with zero creative scope, a total mismatch for a creative director.",
+    "facts": {
+      "lane": "NOT_A_FIT",
+      "seniority": "SENIOR_LEADER",
+      "remote": "UNCLEAR",
+      "geo": "CANADA_OK",
+      "hire_path": "CANADA_POSSIBLE",
+      "employer_base": "US",
+      "pay_currency": "CAD",
+      "timezone": "NOT_STATED",
+      "fit": 0,
+      "comp_min_usd": 158000,
+      "comp_max_usd": 238000,
+      "red_flags": [
+        "No creative or brand responsibilities whatsoever \u2014 it's HR analytics/data product management",
+        "Tied to a physical office location (Toronto or Dallas) with no stated remote policy",
+        "Pay offered in CAD for Canada location, a step down from his US dollar preference"
+      ]
+    },
+    "where": "Toronto, Ontario, Canada office",
+    "salary": "Canada Toronto: 158,000-236,000 CAD; US Dallas: 158,000-238,000 USD"
+  },
+  {
+    "title": "Directeur(trice), Service \u00e0 la client\u00e8le (Assurance de dommages des entreprises) - VILLE DE QU\u00c9BEC",
+    "company": "Northbridge Financial Corporation",
+    "url": "https://www.linkedin.com/jobs/view/4472388340/",
+    "source": "LinkedIn",
+    "score": 0,
+    "score_method": "claude-sonnet-5",
+    "score_reason": "This is a client service director role for commercial insurance, not a creative leadership position.",
     "facts": {
       "lane": "NOT_A_FIT",
       "seniority": "MID",
@@ -1413,41 +948,41 @@
       "comp_min_usd": 0,
       "comp_max_usd": 0,
       "red_flags": [
-        "Not a creative leadership role",
-        "Government operations title, not advertising/brand",
-        "Likely onsite in Edmonton"
+        "Completely unrelated field (insurance customer service, not advertising/creative)",
+        "No indication of remote work or creative scope",
+        "French-language corporate role in insurance, not marketing"
       ]
     },
-    "where": "Edmonton, Alberta, Canada",
+    "where": "Qu\u00e9bec City, Quebec, Canada",
     "salary": ""
   },
   {
-    "title": "Executive Director",
-    "company": "First United Church Community Ministry Society",
-    "url": "https://www.linkedin.com/jobs/view/4497887952/",
+    "title": "Director of Development",
+    "company": "Delaware Valley Community Health Family Medicine Residency Program",
+    "url": "https://www.linkedin.com/jobs/view/4498283553/",
     "source": "LinkedIn",
     "score": 0,
     "score_method": "claude-sonnet-5",
-    "score_reason": "This is a nonprofit social services executive director role in Vancouver with no creative/advertising scope whatsoever.",
+    "score_reason": "Director of Development for a healthcare residency program has nothing to do with creative leadership.",
     "facts": {
       "lane": "NOT_A_FIT",
-      "seniority": "EXECUTIVE",
-      "remote": "ONSITE",
+      "seniority": "MID",
+      "remote": "UNCLEAR",
       "geo": "NOT_STATED",
       "hire_path": "UNCLEAR",
-      "employer_base": "CANADA",
-      "pay_currency": "CAD",
+      "employer_base": "UNCLEAR",
+      "pay_currency": "NOT_STATED",
       "timezone": "NOT_STATED",
       "fit": 0,
-      "comp_min_usd": 104000,
-      "comp_max_usd": 109500,
+      "comp_min_usd": 0,
+      "comp_max_usd": 0,
       "red_flags": [
-        "Onsite only, not remote",
-        "Nonprofit social services leadership, unrelated to creative/advertising background",
-        "Pay in CAD, below target and not creative industry work"
+        "Not a creative role at all",
+        "Likely fundraising/nonprofit development, not creative direction",
+        "No description available to confirm scope"
       ]
     },
-    "where": "Onsite in Vancouver, BC, Canada",
-    "salary": "$142,372 - $150,018 CAD"
+    "where": "Center, IN",
+    "salary": ""
   }
 ]
