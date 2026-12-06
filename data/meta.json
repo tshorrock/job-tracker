@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-05T10:43:44.631006+00:00",
-  "new_count": 3,
-  "total_count": 29,
+  "updated": "2026-12-06T10:22:50.037350+00:00",
+  "new_count": 1,
+  "total_count": 30,
   "model": "claude-sonnet-5",
   "sources": {
     "Apify LinkedIn": {
-      "fetched": 9,
-      "new": 5
+      "fetched": 3,
+      "new": 3
     },
     "LinkedIn alerts": {
-      "fetched": 3,
+      "fetched": 2,
       "new": 0
     },
     "LinkedIn guest": {
-      "fetched": 199,
-      "new": 46
+      "fetched": 187,
+      "new": 39
     },
     "Careers pages": {
-      "fetched": 27,
-      "new": 2
+      "fetched": 25,
+      "new": 0
     },
     "Adzuna": {
       "fetched": 148,
-      "new": 6
+      "new": 3
     },
     "JSearch": {
-      "fetched": 0,
-      "new": 0
+      "fetched": 23,
+      "new": 4
     },
     "RemoteOK": {
       "fetched": 99,
@@ -38,15 +38,15 @@
     },
     "Himalayas": {
       "fetched": 20,
-      "new": 1
+      "new": 0
     }
   },
   "prefilter_dropped": {
-    "hybrid": 5,
+    "hybrid": 6,
     "us_only": 0,
     "blocked_company": 0,
     "already_applied": 0,
-    "us_payroll": 21
+    "us_payroll": 11
   },
   "email": "sent"
 }
