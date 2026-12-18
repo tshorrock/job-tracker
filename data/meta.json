@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-17T08:27:41.642945+00:00",
-  "new_count": 0,
-  "total_count": 37,
+  "updated": "2026-12-18T08:19:32.289164+00:00",
+  "new_count": 4,
+  "total_count": 41,
   "model": "claude-sonnet-5",
   "sources": {
     "Apify LinkedIn": {
-      "fetched": 4,
-      "new": 4
+      "fetched": 5,
+      "new": 3
     },
     "LinkedIn alerts": {
-      "fetched": 4,
-      "new": 1
+      "fetched": 3,
+      "new": 0
     },
     "LinkedIn guest": {
-      "fetched": 220,
-      "new": 47
+      "fetched": 190,
+      "new": 63
     },
     "Careers pages": {
       "fetched": 25,
       "new": 1
     },
     "Adzuna": {
-      "fetched": 125,
-      "new": 1
+      "fetched": 132,
+      "new": 5
     },
     "JSearch": {
-      "fetched": 0,
-      "new": 0
+      "fetched": 46,
+      "new": 12
     },
     "RemoteOK": {
       "fetched": 100,
       "new": 0
     },
     "Working Nomads": {
-      "fetched": 42,
+      "fetched": 43,
       "new": 0
     },
     "Himalayas": {
@@ -42,11 +42,11 @@
     }
   },
   "prefilter_dropped": {
-    "hybrid": 3,
-    "us_only": 0,
+    "hybrid": 7,
+    "us_only": 2,
     "blocked_company": 0,
     "already_applied": 0,
-    "us_payroll": 13
+    "us_payroll": 18
   },
-  "email": "skipped: no new jobs"
+  "email": "sent"
 }
